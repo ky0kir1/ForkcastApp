@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "519541402115",
+    "project_id": "marketpricedev-ce6be",
+    "storage_bucket": "marketpricedev-ce6be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:519541402115:android:23eb8d39032aac78cd3c36",
+        "android_client_info": {
+          "package_name": "com.example.app1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABbpMyYTBf7sQMDAEA1rPcFru7HIVPeq0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
